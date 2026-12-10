@@ -1,0 +1,26 @@
+.site{
+    background: url("/public/Off-road-retrofit-scaled.webp");
+    min-height: 100vh;
+}
+@keyframes navUPdown {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+
+.nav-container {
+    animation: navUPdown 2s ease-in-out infinite;
+  background: #4b5260ba;
+  backdrop-filter: blur(15px);
+}
+
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+}
